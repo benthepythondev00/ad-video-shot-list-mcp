@@ -6,7 +6,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
 const NAME = "ad-video-shot-list-mcp";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -151,11 +151,10 @@ export function buildPayload(toolName, args) {
     country: args.country || "US",
     activeStatus: args.active_status || "active",
     maxVideos: toolName === "generate_shot_list" ? args.max_videos ?? 1 : 1,
-    videoUrls: [],
-    pageIds: [],
   };
-  if (args.reference_video_url) payload.videoUrls.push(args.reference_video_url);
-  if (args.reference_page_id) payload.pageIds.push(String(args.reference_page_id));
+  // RapidAPI rejects an explicit empty array for videoUrls; omit the arrays unless a reference is set.
+  if (args.reference_video_url) payload.videoUrls = [args.reference_video_url];
+  if (args.reference_page_id) payload.pageIds = [String(args.reference_page_id)];
   return payload;
 }
 

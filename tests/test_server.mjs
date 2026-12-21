@@ -153,9 +153,9 @@ test("generate_shot_list calls Apify run-sync with a bounded payload and logs th
       country: "GB",
       activeStatus: "all",
       maxVideos: 2,
-      videoUrls: [],
-      pageIds: [],
     });
+    assert.equal("videoUrls" in captured.body, false);
+    assert.equal("pageIds" in captured.body, false);
     const data = payload(result);
     assert.equal(data.provider, "apify");
     assert.equal(data.status, "ok");

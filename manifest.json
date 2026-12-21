@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "ad-video-shot-list-mcp",
   "display_name": "Ad Video Shot List MCP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Video ad shot list and UGC script skeleton from a product brief, plus a no-key sample tool.",
   "long_description": "Three MCP tools over public Meta Ad Library video ads: generate_shot_list returns timed shots, hook type, pacing, product reveal and a rewritten script for your product brief; generate_script_skeleton returns a shot-by-shot UGC script skeleton; get_sample returns a real saved sample row without an API key. Paid calls use your Apify token or RapidAPI key.",
   "author": {
