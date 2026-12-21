@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ad-video-shot-list": {
+      "command": "node",
+      "args": ["/absolute/path/to/ad-video-shot-list-mcp/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

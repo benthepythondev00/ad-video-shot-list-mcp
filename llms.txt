@@ -1,0 +1,28 @@
+# Ad Video Shot List MCP
+
+> Three MCP tools over public Meta Ad Library video ads: timed video ad shot list from a product brief, UGC script skeleton from a product brief, and a no-key sample output.
+
+- Repository: https://github.com/benthepythondev00/ad-video-shot-list-mcp
+- Listingrail guide: https://listingrail.com/tools/ad-video-shot-list/
+- Apify Actor: https://apify.com/benthepythondev/ad-video-shot-list-api
+- RapidAPI listing: https://rapidapi.com/benthepythondev0/api/meta-ad-video-shot-list-scraper
+- Glama: https://glama.ai/mcp/servers/benthepythondev00/ad-video-shot-list-mcp
+- Official MCP Registry: io.github.benthepythondev00/ad-video-shot-list
+
+## Tools
+
+- `generate_shot_list`: video ad shot list from a product brief. Analyzes 1 to 3 public reference videos and returns `shots` (`start_s`, `end_s`, `visual_beat`, `voiceover`, `on_screen_text`, `shot_job`), `hook_type`, `product_reveal_s`, `pacing_cuts_per_10s` and `rewritten_script`. Apify Free plan cost: $0.04 per video plus $0.02 script rewrite, $0 on failed videos.
+- `generate_script_skeleton`: UGC script skeleton from a product brief. Returns `script_skeleton` with `visual_direction`, `voiceover_line`, `on_screen_text`, `shot_job`, `start_s` and `end_s`. Apify Free plan cost: $0.06 for one reference video.
+- `get_sample`: saved real sample output, no API key, no login. Source run `8bSZV9AZiEzgcnVVK` (build 1.0.7, 21 December 2026), 14 shots and 14 script entries.
+
+## Limits
+
+- `max_videos` 1 to 3 per call; `generate_script_skeleton` uses one reference video.
+- 12 paid calls per minute per process (`SHOT_LIST_MCP_RATE_LIMIT`).
+- $0.25 estimated Free-plan cost cap per call (`SHOT_LIST_MCP_MAX_COST_USD`).
+- 150 second upstream timeout (`SHOT_LIST_MCP_TIMEOUT`).
+- Call log at `~/.ad-video-shot-list-mcp/calls.jsonl` (override with `SHOT_LIST_MCP_LOG`).
+
+## Setup
+
+Set `APIFY_TOKEN` or `RAPIDAPI_KEY`, then run `node server.mjs`. Full client configs, prompts and FAQ: https://github.com/benthepythondev00/ad-video-shot-list-mcp#readme

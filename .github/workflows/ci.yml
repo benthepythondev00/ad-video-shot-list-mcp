@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check syntax
+        run: node --check server.mjs
+      - name: Run offline tests
+        run: node --test tests/test_server.mjs
+      - name: Verify the saved sample matches its source metadata
+        run: |
+          node -e '
+          const fs = require("fs");
+          const tools = JSON.parse(fs.readFileSync("tools.json", "utf8"));
+          const sample = JSON.parse(fs.readFileSync("examples/sample-output.json", "utf8"));
+          if (sample.status !== "ok" || sample.shots.length !== 14 || sample.rewritten_script.length !== 14) process.exit(1);
+          if (tools.sample.run_id !== "8bSZV9AZiEzgcnVVK") process.exit(1);
+          const bundle = JSON.parse(fs.readFileSync("manifest.json", "utf8"));
+          for (const name of tools.tools.map((tool) => tool.name)) if (!bundle.tools.some((tool) => tool.name === name)) process.exit(1);
+          console.log("bundle metadata ok");
+          '

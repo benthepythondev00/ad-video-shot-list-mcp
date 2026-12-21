@@ -1,0 +1,275 @@
+{
+  "status": "ok",
+  "charged": false,
+  "source_type": "meta_ad_library",
+  "ad_id": "965234616610113",
+  "ad_url": "https://www.facebook.com/ads/library/?id=965234616610113",
+  "page_id": "153470341405993",
+  "page_name": "Fit2Run, The Runner's Superstore",
+  "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOXnIxLeNM9DSACIKk84SHgn5V6wdvLN8Geh4txg3W96yhh5ctol0fB0UTFSKQ5zMVbcgsvRph4o7_t63yiKqlvbM8DHPGgnXn5OjCxyVssWA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=lLtVE-0phNcQ7kNvwHtb0pg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjY5NzIwMDg3NjEzNjMzNywiYXNzZXRfYWdlX2RheXMiOjYxNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f5480fcca9679d00&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xQzRDRjYyQzEzQ0JGRDM2OTU5QkQ5NTFFOEMxOTA4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dMaDBReDA4c29nTVFIQUNBQW5zdmE1VmtWTXFidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACainvmot4a9AhUCKAJDMywXQDgwo9cKPXEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lo3w0H3CzYXY6YHDfxAngw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5NQ-R9FidjqJ4B0Czq6YAccH4hY9Cj5TT_3M2PXpzmaF03TP5lrUu5djl4OclvYtw-5vdJNkYFzLlnbpTbKJT0YU9ZAwGh21VGR1eW8_vpQzPtxWnasbHFbXjA&oh=00_AQX4N4ZXfndxRNa2K-ah6_-xfnulHt_hxpxb8xCcNp4sJA&oe=6B2F6C61",
+  "video_duration_s": 22.5,
+  "hook_type": "pattern_interrupt",
+  "hook_summary": "A runner ties shoes and jumps into motion in a sunny park to upbeat energetic music.",
+  "product_reveal_s": null,
+  "pacing_cuts_per_10s": 6.22,
+  "shots": [
+    {
+      "shot_number": 1,
+      "start_s": 0,
+      "end_s": 1,
+      "visual_beat": "Close up of a runner tying his shoes in a park.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "hook"
+    },
+    {
+      "shot_number": 2,
+      "start_s": 1,
+      "end_s": 2,
+      "visual_beat": "Low angle shot of running legs and sneakers on pavement.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 3,
+      "start_s": 2,
+      "end_s": 3.8,
+      "visual_beat": "Runner jumping in place on brick path.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 4,
+      "start_s": 3.8,
+      "end_s": 5,
+      "visual_beat": "Close up adjustment of sunglasses outdoors.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 5,
+      "start_s": 5,
+      "end_s": 6.5,
+      "visual_beat": "Runner taking off running down a street.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 6,
+      "start_s": 6.5,
+      "end_s": 8,
+      "visual_beat": "Side tracking shot of runner jogging past green park.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 7,
+      "start_s": 8,
+      "end_s": 9.5,
+      "visual_beat": "Runner moving past lush ferns and trees.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 8,
+      "start_s": 9.5,
+      "end_s": 11,
+      "visual_beat": "Group of runners gathering together on grass.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 9,
+      "start_s": 11,
+      "end_s": 12.8,
+      "visual_beat": "Runners starting a group run together.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 10,
+      "start_s": 12.8,
+      "end_s": 14.5,
+      "visual_beat": "Rear view of four people jogging in unison.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 11,
+      "start_s": 14.5,
+      "end_s": 16,
+      "visual_beat": "Side angle of runner speeding past a large tree trunk.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 12,
+      "start_s": 16,
+      "end_s": 17.5,
+      "visual_beat": "Group high-fiving after a run.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 13,
+      "start_s": 17.5,
+      "end_s": 19.5,
+      "visual_beat": "Runners celebrating and high-fiving each other.",
+      "voiceover": "",
+      "on_screen_text": "",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 14,
+      "start_s": 19.5,
+      "end_s": 22.5,
+      "visual_beat": "Palm trees silhouette with store logo card overlay.",
+      "voiceover": "",
+      "on_screen_text": "FIT2RUN THE RUNNER'S SUPERSTORE",
+      "shot_job": "cta"
+    }
+  ],
+  "rewritten_script": [
+    {
+      "shot_number": 1,
+      "start_s": 0,
+      "end_s": 1,
+      "visual_direction": "Close up of hands closing a cluttered laptop on a cramped tiny table.",
+      "voiceover_line": "Stuck working in a tiny studio apartment?",
+      "on_screen_text": "Tiny studio apartment?",
+      "shot_job": "hook"
+    },
+    {
+      "shot_number": 2,
+      "start_s": 1,
+      "end_s": 2,
+      "visual_direction": "Low angle shot of someone pushing a bulky desk out of the way.",
+      "voiceover_line": "Tired of tripping over your bulky office setup?",
+      "on_screen_text": "No room for a desk?",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 3,
+      "start_s": 2,
+      "end_s": 3.8,
+      "visual_direction": "Person pulling down a sleek wall-mounted folding desk effortlessly.",
+      "voiceover_line": "Meet the ultimate space-saving wall desk.",
+      "on_screen_text": "Folds flat against the wall",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 4,
+      "start_s": 3.8,
+      "end_s": 5,
+      "visual_direction": "Close up of desk surface locking securely into place.",
+      "voiceover_line": "Sturdy enough for your entire workstation.",
+      "on_screen_text": "Holds laptop & monitor",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 5,
+      "start_s": 5,
+      "end_s": 6.5,
+      "visual_direction": "Remote worker sitting down comfortably in a neat small room.",
+      "voiceover_line": "Get your productivity back without losing your floor space.",
+      "on_screen_text": "Work remote in style",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 6,
+      "start_s": 6.5,
+      "end_s": 8,
+      "visual_direction": "Side tracking shot showing the ultra-slim profile folded against the wall.",
+      "voiceover_line": "It folds completely flat when you clock out.",
+      "on_screen_text": "Disappears when not in use",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 7,
+      "start_s": 8,
+      "end_s": 9.5,
+      "visual_direction": "Panning shot across a clean, minimalist apartment living room.",
+      "voiceover_line": "Transform your small room into a professional office instantly.",
+      "on_screen_text": "Instant home office",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 8,
+      "start_s": 9.5,
+      "end_s": 11,
+      "visual_direction": "Happy remote worker typing away happily on the wall desk.",
+      "voiceover_line": "Loved by thousands of remote workers.",
+      "on_screen_text": "Remote worker approved",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 9,
+      "start_s": 11,
+      "end_s": 12.8,
+      "visual_direction": "Quick montage of different people using the folding desk in various studio apartments.",
+      "voiceover_line": "Perfect for tight spaces, dorms, and tiny homes.",
+      "on_screen_text": "Made for small spaces",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 10,
+      "start_s": 12.8,
+      "end_s": 14.5,
+      "visual_direction": "Rear view of a person folding the desk up in under five seconds.",
+      "voiceover_line": "Setup takes minutes, and cleaning up takes seconds.",
+      "on_screen_text": "Quick 5-minute install",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 11,
+      "start_s": 14.5,
+      "end_s": 16,
+      "visual_direction": "Side angle highlighting the durable wood finish and metal brackets.",
+      "voiceover_line": "Built with premium materials designed to last.",
+      "on_screen_text": "Heavy-duty steel brackets",
+      "shot_job": "b_roll"
+    },
+    {
+      "shot_number": 12,
+      "start_s": 16,
+      "end_s": 17.5,
+      "visual_direction": "Satisfied customer smiling at their organized workstation.",
+      "voiceover_line": "Say goodbye to kitchen table workspace.",
+      "on_screen_text": "Upgrade your setup",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 13,
+      "start_s": 17.5,
+      "end_s": 19.5,
+      "visual_direction": "Close up of laptop and monitor resting securely on the open desk.",
+      "voiceover_line": "Everything you need to work comfortably from home.",
+      "on_screen_text": "Only $249",
+      "shot_job": "social_proof"
+    },
+    {
+      "shot_number": 14,
+      "start_s": 19.5,
+      "end_s": 22.5,
+      "visual_direction": "End card displaying product name, price, and shipping details over a clean minimalist background.",
+      "voiceover_line": "Order yours today for just $249 with free shipping!",
+      "on_screen_text": "FOLDING WALL DESK | $249 + Free Shipping",
+      "shot_job": "cta"
+    }
+  ],
+  "latency_s": 8.67,
+  "error_code": null,
+  "error_message": null,
+  "analyzed_at": "2026-12-21T20:38:04.525952+00:00"
+}

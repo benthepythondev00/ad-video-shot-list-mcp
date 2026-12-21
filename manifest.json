@@ -1,0 +1,69 @@
+{
+  "manifest_version": "0.3",
+  "name": "ad-video-shot-list-mcp",
+  "display_name": "Ad Video Shot List MCP",
+  "version": "1.0.0",
+  "description": "Video ad shot list and UGC script skeleton from a product brief, plus a no-key sample tool.",
+  "long_description": "Three MCP tools over public Meta Ad Library video ads: generate_shot_list returns timed shots, hook type, pacing, product reveal and a rewritten script for your product brief; generate_script_skeleton returns a shot-by-shot UGC script skeleton; get_sample returns a real saved sample row without an API key. Paid calls use your Apify token or RapidAPI key.",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://apify.com/benthepythondev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/ad-video-shot-list-mcp.git"
+  },
+  "homepage": "https://listingrail.com/tools/ad-video-shot-list/",
+  "documentation": "https://github.com/benthepythondev00/ad-video-shot-list-mcp#readme",
+  "support": "https://github.com/benthepythondev00/ad-video-shot-list-mcp/issues",
+  "license": "MIT",
+  "keywords": ["mcp", "video-ads", "shot-list", "script", "meta-ad-library", "ugc", "apify", "rapidapi"],
+  "tools": [
+    {
+      "name": "generate_shot_list",
+      "description": "Generate a video ad shot list from a product brief: timed shots, hook type, pacing, product reveal and a rewritten script."
+    },
+    {
+      "name": "generate_script_skeleton",
+      "description": "Generate a UGC script skeleton from a product brief: shot-by-shot visual direction, voiceover line, on-screen text and shot job."
+    },
+    {
+      "name": "get_sample",
+      "description": "Return a saved real sample shot list and script skeleton with no API key."
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}",
+        "RAPIDAPI_KEY": "${user_config.rapidapi_key}"
+      }
+    }
+  },
+  "user_config": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/settings/integrations. Required for generate_shot_list and generate_script_skeleton; leave empty to try get_sample first.",
+      "sensitive": true,
+      "required": false
+    },
+    "rapidapi_key": {
+      "type": "string",
+      "title": "RapidAPI key",
+      "description": "Optional RapidAPI key with an active plan on the Meta Ad Video Shot-List Scraper listing. Used only when Apify token is empty.",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

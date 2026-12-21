@@ -1,0 +1,277 @@
+{
+  "version": "1.0.0",
+  "name": "ad-video-shot-list-mcp",
+  "actor": {
+    "name": "ad-video-shot-list-api",
+    "username": "benthepythondev",
+    "apify_url": "https://apify.com/benthepythondev/ad-video-shot-list-api",
+    "rapidapi_slug": "meta-ad-video-shot-list-scraper",
+    "rapidapi_host": "meta-ad-video-shot-list-scraper.p.rapidapi.com",
+    "rapidapi_url": "https://rapidapi.com/benthepythondev0/api/meta-ad-video-shot-list-scraper",
+    "owned_page": "https://listingrail.com/tools/ad-video-shot-list/",
+    "repo_url": "https://github.com/benthepythondev00/ad-video-shot-list-mcp"
+  },
+  "sample": {
+    "run_id": "8bSZV9AZiEzgcnVVK",
+    "dataset_id": "BEFm5hQctAG635Zlq",
+    "build": "1.0.7",
+    "captured_at": "2026-12-21",
+    "note": "One real ok row from the live Apify Actor; the same row can be imported into the Listingrail shot list editor."
+  },
+  "pricing": {
+    "checked_on": "2026-12-21",
+    "currency": "USD",
+    "apify": {
+      "effective": "2026-12-22T11:50:57Z",
+      "billing": "pay-per-event",
+      "events": {
+        "ad-shot-list": {
+          "per": "analyzed video",
+          "usd": {
+            "free": 0.04,
+            "bronze": 0.04,
+            "silver": 0.035,
+            "gold": 0.03,
+            "platinum": 0.03,
+            "diamond": 0.03
+          }
+        },
+        "script-rewrite": {
+          "per": "analyzed video with productBrief",
+          "usd": {
+            "free": 0.02,
+            "bronze": 0.02,
+            "silver": 0.018,
+            "gold": 0.015,
+            "platinum": 0.015,
+            "diamond": 0.015
+          }
+        },
+        "extra-video-minute": {
+          "per": "started minute over 120 seconds",
+          "usd": {
+            "free": 0.01,
+            "bronze": 0.01,
+            "silver": 0.01,
+            "gold": 0.01,
+            "platinum": 0.01,
+            "diamond": 0.01
+          }
+        }
+      },
+      "failed_video_usd": 0,
+      "note": "Event prices published for the schedule starting 2026-12-22T11:50:57Z; the Apify Store pricing page is authoritative and a previously scheduled legacy entry applied before that time. This schedule has no actor-start event."
+    },
+    "rapidapi": {
+      "billing": "monthly plan with per-request overage on paid plans",
+      "plans": [
+        {
+          "name": "BASIC",
+          "usd_month": 0,
+          "requests_month": 10,
+          "limit": "hard",
+          "overage_usd": 0,
+          "requests_per_second": 1
+        },
+        {
+          "name": "PRO",
+          "usd_month": 4.99,
+          "requests_month": 254,
+          "limit": "soft",
+          "overage_usd": 0.01965,
+          "requests_per_second": 2
+        },
+        {
+          "name": "ULTRA",
+          "usd_month": 29.99,
+          "requests_month": 1528,
+          "limit": "soft",
+          "overage_usd": 0.01963,
+          "requests_per_second": 3
+        },
+        {
+          "name": "MEGA",
+          "usd_month": 99.99,
+          "requests_month": 5094,
+          "limit": "soft",
+          "overage_usd": 0.01963,
+          "requests_per_second": 3
+        }
+      ],
+      "note": "Plan quotas and prices read from the live RapidAPI Studio listing on 2026-12-21."
+    }
+  },
+  "limits": {
+    "max_videos_per_call": 3,
+    "wrapper_calls_per_minute": 12,
+    "max_estimated_cost_usd": 0.25,
+    "upstream_timeout_seconds": 150,
+    "note": "generate_shot_list accepts max_videos 1 to 3 and generate_script_skeleton always analyzes 1 reference video. Free Apify accounts are capped at 3 videos per run unless a geminiApiKey (BYOK) is supplied; this server does not expose geminiApiKey or proxyConfiguration."
+  },
+  "tools": [
+    {
+      "name": "generate_shot_list",
+      "title": "Video Ad Shot List from Product Brief",
+      "description": "Generate a video ad shot list from a product brief: analyze a public Meta Ad Library reference video (or a direct MP4, MOV or WebM URL) and return timed shots with start_s, end_s, visual_beat, voiceover, on_screen_text and shot_job, plus hook_type, hook_summary, product_reveal_s, pacing_cuts_per_10s and a rewritten_script for your product brief. Requires APIFY_TOKEN or RAPIDAPI_KEY. Example cost on the Apify Free plan: $0.06 for one video (ad-shot-list $0.04 plus script-rewrite $0.02) and $0 on a failed video.",
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "product_brief": {
+            "type": "string",
+            "title": "Product brief",
+            "minLength": 10,
+            "maxLength": 2000,
+            "description": "Your product, target buyer and offer. The Actor follows the reference video pacing and shot jobs and writes an original script for this brief without copying competitor brand names or ad copy."
+          },
+          "reference_keyword": {
+            "type": "string",
+            "title": "Reference keyword",
+            "default": "Nike",
+            "maxLength": 80,
+            "description": "Public Meta Ad Library search keyword used to pick the reference video when no reference video URL or page ID is given."
+          },
+          "reference_video_url": {
+            "type": "string",
+            "title": "Reference video URL",
+            "maxLength": 1000,
+            "description": "Optional public Meta Ad Library URL (https://www.facebook.com/ads/library/?id=...) or direct MP4, MOV or WebM URL you have permission to use. Takes precedence over page ID and keyword."
+          },
+          "reference_page_id": {
+            "type": "string",
+            "title": "Reference Meta page ID",
+            "pattern": "^[0-9]{5,20}$",
+            "description": "Optional numeric Meta advertiser Page ID. Used when no reference video URL is given."
+          },
+          "country": {
+            "type": "string",
+            "title": "Country",
+            "default": "US",
+            "pattern": "^([A-Z]{2}|ALL)$",
+            "description": "Two-letter ISO country code for the Meta Ad Library search, or ALL."
+          },
+          "active_status": {
+            "type": "string",
+            "title": "Ad active status",
+            "enum": [
+              "active",
+              "inactive",
+              "all"
+            ],
+            "default": "active",
+            "description": "Filter Meta Ad Library results by active status."
+          },
+          "max_videos": {
+            "type": "integer",
+            "title": "Max videos",
+            "minimum": 1,
+            "maximum": 3,
+            "default": 1,
+            "description": "Reference videos to analyze, 1 to 3 (default 1). Each successful video adds one ad-shot-list and one script-rewrite charge. Capped at 3 to match the Apify Free plan per-run cap."
+          }
+        },
+        "required": [
+          "product_brief"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "generate_script_skeleton",
+      "title": "UGC Script Skeleton from Product Brief",
+      "description": "Generate a UGC script skeleton from a product brief: analyze one public Meta Ad Library reference video and return the shot-by-shot rewritten_script with visual_direction, voiceover_line, on_screen_text, shot_job, start_s and end_s, adapted to your product without competitor brand names or copied ad copy. Requires APIFY_TOKEN or RAPIDAPI_KEY. Example cost on the Apify Free plan: $0.06 (ad-shot-list $0.04 plus script-rewrite $0.02) and $0 on a failed video.",
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "product_brief": {
+            "type": "string",
+            "title": "Product brief",
+            "minLength": 10,
+            "maxLength": 2000,
+            "description": "Your product, target buyer and offer. The returned UGC script skeleton is written for this brief, using one reference ad only for pacing and shot-job order."
+          },
+          "reference_keyword": {
+            "type": "string",
+            "title": "Reference keyword",
+            "default": "Nike",
+            "maxLength": 80,
+            "description": "Public Meta Ad Library search keyword used to pick the reference video when no reference video URL or page ID is given."
+          },
+          "reference_video_url": {
+            "type": "string",
+            "title": "Reference video URL",
+            "maxLength": 1000,
+            "description": "Optional public Meta Ad Library URL (https://www.facebook.com/ads/library/?id=...) or direct MP4, MOV or WebM URL you have permission to use. Takes precedence over page ID and keyword."
+          },
+          "reference_page_id": {
+            "type": "string",
+            "title": "Reference Meta page ID",
+            "pattern": "^[0-9]{5,20}$",
+            "description": "Optional numeric Meta advertiser Page ID. Used when no reference video URL is given."
+          },
+          "country": {
+            "type": "string",
+            "title": "Country",
+            "default": "US",
+            "pattern": "^([A-Z]{2}|ALL)$",
+            "description": "Two-letter ISO country code for the Meta Ad Library search, or ALL."
+          },
+          "active_status": {
+            "type": "string",
+            "title": "Ad active status",
+            "enum": [
+              "active",
+              "inactive",
+              "all"
+            ],
+            "default": "active",
+            "description": "Filter Meta Ad Library results by active status."
+          }
+        },
+        "required": [
+          "product_brief"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_sample",
+      "title": "Sample Shot List and Script Skeleton (No Key)",
+      "description": "Return a saved real sample shot list and UGC script skeleton with no API key or login. Use it to inspect field names, output shape, pricing and limits before a paid generate_shot_list or generate_script_skeleton call. Source: Apify run 8bSZV9AZiEzgcnVVK (build 1.0.7, 21 December 2026).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "title": "Sample part",
+            "enum": [
+              "full",
+              "shot_list",
+              "script_skeleton"
+            ],
+            "default": "full",
+            "description": "full returns the saved row with every field; shot_list returns ad metadata and shots; script_skeleton returns the rewritten_script list."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}
